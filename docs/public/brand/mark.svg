@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="选机场 XuanJichang 标识">
+  <rect width="64" height="64" rx="14" fill="#292D32"/>
+  <path d="M18 18L32 32M32 32L46 18M32 32L18 46M32 32L46 46" stroke="#FCFBF7" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M32 32L46 18" stroke="#EAA45F" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="3.5" fill="#FCFBF7"/>
+  <circle cx="46" cy="18" r="4" fill="#EAA45F"/>
+  <circle cx="18" cy="46" r="3.5" fill="#77736E"/>
+  <circle cx="46" cy="46" r="3.5" fill="#FCFBF7"/>
+  <circle cx="32" cy="32" r="4" fill="#FCFBF7" stroke="#292D32" stroke-width="1.5"/>
+</svg>

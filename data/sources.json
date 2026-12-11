@@ -1,0 +1,79 @@
+[
+  {
+    "sourceId": "src-brands-v22",
+    "title": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2",
+    "version": "V2.2",
+    "updatedAt": "2026-12-09",
+    "role": "34家机场品牌、231条原始价格行、候选关键词与问答主母档案"
+  },
+  {
+    "sourceId": "src-guangsuyun",
+    "title": "主推光速云品牌信息",
+    "version": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "role": "光速云第一主推专项资料与详细权益/优惠说明"
+  },
+  {
+    "sourceId": "src-clients-v20",
+    "title": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0",
+    "version": "V2.0",
+    "updatedAt": "2026-12-09",
+    "role": "28份全平台代理客户端档案、336组候选关键词与84条问答"
+  },
+  {
+    "sourceId": "src-ai-v10",
+    "title": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0",
+    "version": "V1.0",
+    "updatedAt": "2026-12-09",
+    "role": "45份通用AI工具档案、540组候选关键词与135条问答"
+  },
+  {
+    "sourceId": "src-shortdrama-v10",
+    "title": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0",
+    "version": "V1.0",
+    "updatedAt": "2026-12-11",
+    "role": "40份AI短剧工具档案、6类工具、9步流程、480组候选关键词与140条问答"
+  },
+  {
+    "sourceId": "src-resources-v10",
+    "title": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0",
+    "version": "V1.0",
+    "updatedAt": "2026-12-09",
+    "role": "48份免费资源档案、576组候选关键词与144条问答"
+  },
+  {
+    "sourceId": "src-charts-v20",
+    "title": "机场品牌图表样式 (通用V2.0)",
+    "version": "V2.0",
+    "updatedAt": "2026-12-11",
+    "role": "十二类专业网络观测图表与数据口径规范"
+  },
+  {
+    "sourceId": "src-matrix-v30",
+    "title": "通用全站内容矩阵生产系统 V3.0",
+    "version": "V3.0",
+    "updatedAt": "2026-12-11",
+    "role": "十二大内容矩阵、实体数据底座与S/A/B/C生产规范"
+  },
+  {
+    "sourceId": "src-fusion-v20",
+    "title": "八份知识资料融合补充指令 V2.0",
+    "version": "V2.0",
+    "updatedAt": "2026-12-11",
+    "role": "八份核心资料版本统一与跨库实体融合规则"
+  },
+  {
+    "sourceId": "src-speedtest-20260811",
+    "title": "16个机场测速实测资料包 V2 (2026-08-11)",
+    "version": "2026-08-12-v2",
+    "updatedAt": "2026-08-12",
+    "role": "16张manifest实测图 + 3张2026-07补充图"
+  },
+  {
+    "sourceId": "src-gsy-supp-20260819",
+    "title": "光速云补充测速与解锁截图集 (2026-08-19)",
+    "version": "2026-08-19",
+    "updatedAt": "2026-08-19",
+    "role": "3张62节点SS测速解锁图 + 2张70节点VLESS/AnyTLS测速解锁图"
+  }
+]

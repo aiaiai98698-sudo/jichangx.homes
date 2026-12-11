@@ -1,0 +1,33 @@
+{
+  "project": "选机场 XuanJichang",
+  "domain": "https://jichangx.homes",
+  "domainSource": "V30.0 Project Fixed Config & docs/.vitepress/config.ts",
+  "environmentLabel": "production_ready (indexable: true)",
+  "phase": "ready-for-remote-deploy",
+  "localPrelaunchGate": "PASS",
+  "productionOnlineGate": "not-run (awaiting explicit deployment authorization)",
+  "searchPlatformGate": "not-run (awaiting ownership tokens & deployment)",
+  "updatedAt": "2026-12-11",
+  "nodeVersion": "v24.11.1",
+  "vitepressVersion": "^1.6.3",
+  "pagefindVersion": "^1.3.0",
+  "gates": {
+    "A": "PASS",
+    "B": "PASS",
+    "C": "PASS",
+    "D": "PASS"
+  },
+  "inheritedV2Audit": {
+    "findingsFile": "reports/preventive-seo-findings.json",
+    "resolvedIds": [
+      "AUD-P1-001",
+      "AUD-P2-001",
+      "AUD-P2-002"
+    ],
+    "openPrelaunchGates": [
+      "AUD-P1-002",
+      "AUD-P1-003",
+      "AUD-P3-001"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#FCFBF7"/>
+  <rect x="40" y="40" width="1120" height="550" rx="20" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="2"/>
+  <rect x="40" y="40" width="1120" height="8" fill="#EAA45F"/>
+  <rect x="96" y="108" width="72" height="72" rx="16" fill="#292D32"/>
+  <path d="M114 126L132 144M132 144L114 162M132 144L150 162" stroke="#FCFBF7" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M132 144L150 126" stroke="#EAA45F" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="150" cy="126" r="4.5" fill="#EAA45F"/>
+  <text x="190" y="142" fill="#292D32" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="34" font-weight="700">选机场 XuanJichang</text>
+  <text x="190" y="176" fill="#B46F32" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="600" letter-spacing="2">X-CHOICE · CHOICE JOURNAL · JICHANGX.HOMES</text>
+  <text x="96" y="275" fill="#292D32" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="52" font-weight="700">选对机场，连接更自由。</text>
+  <text x="96" y="340" fill="#77736E" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="26">看懂价格、比较权益、了解线路、明智选择</text>
+  <g transform="translate(96, 410)">
+    <rect width="236" height="96" rx="12" fill="#F2EDE4" stroke="#DDD9D0"/>
+    <text x="20" y="40" fill="#B46F32" font-family="monospace" font-size="14" font-weight="700">01 / PRICE &amp; QUOTA</text>
+    <text x="20" y="72" fill="#292D32" font-family="sans-serif" font-size="22" font-weight="600">价格与流量周期</text>
+  </g>
+  <g transform="translate(356, 410)">
+    <rect width="236" height="96" rx="12" fill="#F2EDE4" stroke="#DDD9D0"/>
+    <text x="20" y="40" fill="#B46F32" font-family="monospace" font-size="14" font-weight="700">02 / X-RIGHTS</text>
+    <text x="20" y="72" fill="#292D32" font-family="sans-serif" font-size="22" font-weight="600">产品权益对照</text>
+  </g>
+  <g transform="translate(616, 410)">
+    <rect width="236" height="96" rx="12" fill="#F2EDE4" stroke="#DDD9D0"/>
+    <text x="20" y="40" fill="#B46F32" font-family="monospace" font-size="14" font-weight="700">03 / NETWORK</text>
+    <text x="20" y="72" fill="#292D32" font-family="sans-serif" font-size="22" font-weight="600">线路与客户端</text>
+  </g>
+  <g transform="translate(876, 410)">
+    <rect width="236" height="96" rx="12" fill="#101827" stroke="#334155"/>
+    <text x="20" y="40" fill="#EAA45F" font-family="monospace" font-size="14" font-weight="700">04 / EVIDENCE</text>
+    <text x="20" y="72" fill="#F1F5F9" font-family="sans-serif" font-size="22" font-weight="600">证据与风险核查</text>
+  </g>
+</svg>

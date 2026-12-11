@@ -1,0 +1,51 @@
+[
+  {
+    "conflictId": "conf-gsy-plans",
+    "brandId": "guangsuyun",
+    "topic": "套餐档数表述差异（4档 vs 7档）",
+    "details": "《主推光速云品牌信息.txt》重点列出致敬斯诺克147永久、轻量版、极速版、定制版 4 档；V2.2 完整价格表包含全部 7 档（增加流光版 34元、量子版 68元、无界版 138元）。",
+    "resolution": "按 V30.0 要求：首页展示固定 4 档（极速版→量子版→轻量版→147永久），光速云详情页完整展示全部 7 档，并标注原始来源差异。"
+  },
+  {
+    "conflictId": "conf-kexinyun-date",
+    "brandId": "kexinyun",
+    "topic": "可信云测速截图底部完整日历日期不清晰",
+    "details": "speedtest-manifest.json 标注 dateConfidence 为 date-inferred-from-batch-time-visible-in-image（图内见 15:32:35 CST，缺完整日期）。",
+    "resolution": "按 2026-08-11 批次暂记并显式标记 review-required-date-inferred，提示上线前需复核原始测试记录。"
+  },
+  {
+    "conflictId": "conf-gsy-supp-header",
+    "brandId": "guangsuyun",
+    "topic": "光速云 5 张补充截图缺少图内品牌头与时间戳，且存在 SS 62节点与 VLESS 70节点两套池",
+    "details": "图内未印品牌名称与日期（仅文件修改日期为 2026-08-19），且前三张为 SC-2.3.1 62节点 SS，后两张为 喵速 4.7.0 70节点 VLESS/AnyTLS。",
+    "resolution": "按 file-timestamp-inferred-2026-08-19 与 review-required-no-embedded-date 严格隔离标注，禁止混为一谈。"
+  },
+  {
+    "conflictId": "conf-july-unmanifested",
+    "brandId": "breezenet,worryfree",
+    "topic": "资料包内多出 3 张未入 speedtest-manifest.json 的 2026-07 截图",
+    "details": "包含微风-节点测速实测.png (2026-07-19)、无忧链接.jpg (2026-07-18)、无忧链接2.jpg (2026-07-18)，图底自注“本测试为试验性结果，仅供参考”。",
+    "resolution": "按 supplemental-2026-07 独立批次纳入并显式注明“试验性参考，未入 08-11 manifest”。"
+  },
+  {
+    "conflictId": "conf-kuaili-double-https",
+    "brandId": "kuaili",
+    "topic": "快狸原始资料含错误双 HTTPS 前缀链接与正常链接并存",
+    "details": "V2.2 附录 A 已记录存在错误双协议前缀原文写法（`https://https://work.kuailicloud.cc/...`），同时保留修正版入口 `https://work.kuailicloud.cc/#/?code=AiqyM8oG`。",
+    "resolution": "CTA 仅输出单协议规范 URL，原始错误写法在冲突记录中留档追溯。"
+  },
+  {
+    "conflictId": "conf-lowprice-yearly-totals",
+    "brandId": "dalaoyun,shandianshu,yunjiexian,liulianyun,shenxing,huanqiuti,tiziyun",
+    "topic": "7 家低预算年付品牌仅提供折算月均价（如约5.6元/月），未提供完整套餐表或实付年付总价",
+    "details": "V2.2 附录 A 明确禁止由折算月价反推实际年付总金额。",
+    "resolution": "数据层将 amount 设为 null，保留 approxMonthlyEquivalent 供参考，计算器拒绝缺少实付总额的自动推算。"
+  },
+  {
+    "conflictId": "conf-historical-brands",
+    "brandId": "yuzoucloud,lingdongcloud,wavenet,edgenova",
+    "topic": "宇宙云、灵动云、浪网、边缘节点为历史档案，现行在售与运营状态未核验",
+    "details": "部分原表存在缺失流量列（如浪网个别档位仅写“每月”）。",
+    "resolution": "标记 isHistorical: true，不纳入现行在售价格榜，禁用当前商业购买 CTA。"
+  }
+]

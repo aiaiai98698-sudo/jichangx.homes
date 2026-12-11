@@ -1,0 +1,33 @@
+{
+  "name": "jichangx-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "选机场 XuanJichang — 中文机场选购与产品价值研究门户",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "node scripts/prebuild.mjs && vitepress build docs && node scripts/postbuild.mjs",
+    "preview": "vitepress preview docs",
+    "typecheck": "vue-tsc --noEmit",
+    "verify:data": "node scripts/verify-data.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs",
+    "verify:browser": "node scripts/verify-browser.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "optimize:media": "node scripts/optimize-media.mjs",
+    "indexnow:dry": "node scripts/submit-indexnow.mjs --dry-run",
+    "verify": "npm run verify:data && npm run build && npm run verify:seo && npm run verify:browser"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.51.1",
+    "typescript": "^5.7.3",
+    "vue-tsc": "^2.2.8"
+  }
+}

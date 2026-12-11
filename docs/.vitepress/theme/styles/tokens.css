@@ -1,0 +1,56 @@
+:root {
+  /* Choice Journal — Modern Consumer Technology Editorial */
+  --xj-bg: #FCFBF7;
+  --xj-surface: #FFFFFF;
+  --xj-sand: #F2EDE4;
+  --xj-ink: #292D32;
+  --xj-ink-strong: #1A1D21;
+  --xj-muted: #5F5B56;
+  --xj-muted-light: #77736E;
+  --xj-accent: #EAA45F;
+  --xj-accent-soft: #FDF3E7;
+  --xj-copper: #B46F32;
+  --xj-copper-dark: #8F5420;
+  --xj-border: #DDD9D0;
+  --xj-border-soft: #EAE6DE;
+
+  /* Status tokens (accessible contrast on light bg) */
+  --xj-ok-bg: #EBF7F2;
+  --xj-ok-fg: #136B4F;
+  --xj-warn-bg: #FDF5E6;
+  --xj-warn-fg: #8C5314;
+  --xj-err-bg: #FCEEEF;
+  --xj-err-fg: #9D2A37;
+  --xj-info-bg: #EFF4FA;
+  --xj-info-fg: #244C7A;
+  --xj-unknown-bg: #F1EFEA;
+  --xj-unknown-fg: #5D5A55;
+
+  /* Dark Network Observatory scoped tokens */
+  --obs-bg: #101827;
+  --obs-panel-1: #172235;
+  --obs-panel-2: #1E2B40;
+  --obs-border: #334155;
+  --obs-grid: #29374B;
+  --obs-text: #F1F5F9;
+  --obs-muted: #B3C0D1;
+  --obs-neutral: #8CA9D6;
+  --obs-ok: #54C6A0;
+  --obs-warn: #E7B96B;
+  --obs-fail: #F08B94;
+  --obs-unknown: #A0AABC;
+
+  /* Typography & Layout */
+  --xj-font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Helvetica Neue', sans-serif;
+  --xj-font-serif: 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', Georgia, serif;
+  --xj-font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --xj-max-w: 1240px;
+  --xj-article-w: 800px;
+  --xj-header-h: 68px;
+  --xj-radius-sm: 6px;
+  --xj-radius-md: 12px;
+  --xj-radius-lg: 18px;
+  --xj-shadow-sm: 0 1px 3px rgba(41, 45, 50, 0.05);
+  --xj-shadow-md: 0 8px 24px rgba(41, 45, 50, 0.06);
+}

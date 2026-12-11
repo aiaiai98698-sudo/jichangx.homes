@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iepl",
+    "category": "route",
+    "name": "IEPL 专线",
+    "summary": "IPLC 的以太网专线形式，常用于跨境企业级点对点低抖动传输，具体服务商是否真正全程使用需独立证据。"
+  },
+  {
+    "id": "iplc",
+    "category": "route",
+    "name": "IPLC 国际专线",
+    "summary": "点对点国际私有出租线路，不经公网常规国际出口拥塞路径，但成本较高且不同套餐覆盖节点可能不同。"
+  },
+  {
+    "id": "bgp",
+    "category": "route",
+    "name": "BGP 多线调度",
+    "summary": "通过边界网关协议实现多运营商接入与路径优化，具体效果取决于接入商与入口节点质量。"
+  },
+  {
+    "id": "transit",
+    "category": "route",
+    "name": "国内中转线路",
+    "summary": "通过国内服务器转发至境外落地节点以改善跨境连接稳定性，存在入口带宽上限与转发链路依赖。"
+  },
+  {
+    "id": "direct",
+    "category": "route",
+    "name": "直连线路",
+    "summary": "本地网络直接连接境外服务器，成本较低但受运营商国际出口高峰拥塞影响更明显。"
+  },
+  {
+    "id": "vless",
+    "category": "protocol",
+    "name": "VLESS",
+    "summary": "Xray-core 生态中的轻量无状态代理协议，通常配合 TLS/XTLS/Reality 使用，需核对客户端内核版本支持。"
+  },
+  {
+    "id": "vmess",
+    "category": "protocol",
+    "name": "VMess",
+    "summary": "V2Ray 传统加密传输协议，兼容性广但配置参数（如时间同步、AlterID）需与客户端匹配。"
+  },
+  {
+    "id": "trojan",
+    "category": "protocol",
+    "name": "Trojan",
+    "summary": "基于 TLS 的伪装传输协议，在主流 Mihomo/Xray/sing-box 客户端中普遍具备支持基础。"
+  },
+  {
+    "id": "shadowsocks",
+    "category": "protocol",
+    "name": "Shadowsocks",
+    "summary": "经典轻量加密代理协议（含 AEAD / SS2022 变体），注意部分新版加密方式需对应内核版本。"
+  },
+  {
+    "id": "hysteria2",
+    "category": "protocol",
+    "name": "Hysteria 2",
+    "summary": "基于 QUIC 的高速拥塞控制协议，在弱网环境常有表现优势，但部分网络存在 UDP QoS 限制且并非所有旧客户端兼容。"
+  },
+  {
+    "id": "mihomo",
+    "category": "core",
+    "name": "Mihomo (原 Clash.Meta)",
+    "summary": "当前桌面与移动 Clash 系衍生客户端最主流的开源代理内核，支持 Clash YAML 与多协议。"
+  },
+  {
+    "id": "xray",
+    "category": "core",
+    "name": "Xray-core",
+    "summary": "v2rayN / v2rayNG 等客户端常用核心之一，对 VLESS / Reality 特性支持紧跟上游更新。"
+  },
+  {
+    "id": "sing-box",
+    "category": "core",
+    "name": "sing-box",
+    "summary": "新一代通用多协议代理平台与内核，采用独立 JSON 配置格式，支持 TUN 与规则集。"
+  },
+  {
+    "id": "dns",
+    "category": "concept",
+    "name": "DNS 解析与分流",
+    "summary": "控制域名解析路径与防泄露机制，错误的 DNS 配置常导致“能连上但打不开网页”或地区误判。"
+  },
+  {
+    "id": "tun",
+    "category": "concept",
+    "name": "TUN 虚拟网卡模式",
+    "summary": "在操作系统网络层接管全部或指定流量，解决不遵循系统代理环境变量的终端/桌面软件连接问题。"
+  },
+  {
+    "id": "system-proxy",
+    "category": "concept",
+    "name": "系统代理",
+    "summary": "通过操作系统 HTTP/SOCKS 代理配置引导浏览器等支持程序走代理，不接管忽略系统设置的底层进程。"
+  },
+  {
+    "id": "routing-rules",
+    "category": "concept",
+    "name": "分流规则",
+    "summary": "根据域名、IP 段或进程规则决定直连、代理或拦截，直接影响国内外访问体验与流量消耗。"
+  },
+  {
+    "id": "residential-ip",
+    "category": "ip",
+    "name": "住宅 IP",
+    "summary": "归属地宽带运营商分配给家庭用户的 IP 段，常被用于特定风控敏感场景，但标称住宅 IP 仍需核验 ASN。"
+  },
+  {
+    "id": "native-ip",
+    "category": "ip",
+    "name": "原生 IP",
+    "summary": "IP 注册地与实际物理广播地及服务区一致的 IP，不一定等同于所有流媒体或 AI 永久解锁。"
+  },
+  {
+    "id": "dedicated-ip",
+    "category": "ip",
+    "name": "独享 IP",
+    "summary": "仅限单一购买者或定制实例使用的独立出口 IP，通常见于高价定制方案而非普通共享机场套餐。"
+  },
+  {
+    "id": "datacenter-ip",
+    "category": "ip",
+    "name": "机房 IP",
+    "summary": "数据中心托管服务商批量分配的 IP 段，带宽充足但较容易触发部分流媒体或 AI 平台的风控策略。"
+  },
+  {
+    "id": "bandwidth",
+    "category": "metric",
+    "name": "标称带宽 vs 实测吞吐",
+    "summary": "服务器端口标称上限（如 2.5Gbps）不等于终端单线程实测速度，后者受本地宽带、跨网互联与并发影响。"
+  },
+  {
+    "id": "traffic-multiplier",
+    "category": "metric",
+    "name": "流量倍率",
+    "summary": "节点消耗流量的计费乘数（如 1x 按实消耗，2x 消耗双倍额度），低价大流量套餐尤须核查高倍率节点占比。"
+  },
+  {
+    "id": "latency",
+    "category": "metric",
+    "name": "延迟 (RTT / HTTPS Ping)",
+    "summary": "ICMP/TCP/TLS RTT 与应用层 HTTPS 延迟口径不同，单一低延迟不代表大文件吞吐高。"
+  },
+  {
+    "id": "jitter",
+    "category": "metric",
+    "name": "网络抖动 (Jitter)",
+    "summary": "连续数据包往返延迟的波动幅度，直接影响语音通话、实时交互与稳定观感。"
+  },
+  {
+    "id": "packet-loss",
+    "category": "metric",
+    "name": "丢包率",
+    "summary": "传输过程中丢失数据包的比例，必须基于实际发送/接收采样计算，不得因页面连通而推定 0% 丢包。"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "domain": "https://jichangx.homes",
+  "brandZh": "选机场",
+  "brandEn": "XuanJichang",
+  "concept": "X-Choice · 明智之选",
+  "positioning": "中文机场选购与产品价值研究门户",
+  "slogan": "选对机场，连接更自由。",
+  "subtitle": "看懂价格、比较权益、了解线路、明智选择。",
+  "visualTheme": "Choice Journal · 现代消费科技杂志",
+  "language": "zh-CN",
+  "flagshipBrandId": "guangsuyun",
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "indexableDefault": true,
+  "deploymentPrimary": "apache",
+  "deploymentFallback": "cloudflare-pages",
+  "disclosureText": "含推广链接，通过链接注册可能为本站带来佣金。商业推荐顺序不构成客观性能、稳定性或安全性排名。",
+  "generatedAt": "2026-12-11"
+}

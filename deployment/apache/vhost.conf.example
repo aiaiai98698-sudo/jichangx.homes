@@ -1,0 +1,21 @@
+# Example Apache 2.4 VirtualHost for https://jichangx.homes
+# DocumentRoot points to the built VitePress static output directory (docs/.vitepress/dist).
+
+<VirtualHost *:443>
+  ServerName jichangx.homes
+  ServerAlias www.jichangx.homes
+
+  DocumentRoot /var/www/jichangx.homes/docs/.vitepress/dist
+
+  <Directory /var/www/jichangx.homes/docs/.vitepress/dist>
+    Options -Indexes +FollowSymLinks
+    AllowOverride All
+    Require all granted
+  </Directory>
+
+  ErrorDocument 404 /404.html
+
+  SSLEngine on
+  # SSLCertificateFile /path/to/fullchain.pem
+  # SSLCertificateKeyFile /path/to/privkey.pem
+</VirtualHost>

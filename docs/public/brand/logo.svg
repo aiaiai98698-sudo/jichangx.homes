@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" fill="none" role="img" aria-label="选机场 XuanJichang">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#292D32"/>
+  <path d="M13 15L22 24M22 24L13 33M22 24L31 33" stroke="#FCFBF7" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M22 24L31 15" stroke="#EAA45F" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="31" cy="15" r="2.8" fill="#EAA45F"/>
+  <circle cx="22" cy="24" r="2.5" fill="#FCFBF7"/>
+  <text x="54" y="25" fill="#292D32" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="19" font-weight="700" letter-spacing="0.5">选机场</text>
+  <text x="54" y="40" fill="#77736E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.8">XUANJICHANG · X-CHOICE</text>
+</svg>

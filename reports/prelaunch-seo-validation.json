@@ -1,0 +1,1495 @@
+{
+  "domain": "https://jichangx.homes",
+  "indexable": true,
+  "environment": "production_ready (indexable: true)",
+  "checkedAt": "2026-12-11",
+  "totalHtmlRoutes": 82,
+  "sitemapLocCount": 80,
+  "gates": {
+    "A_contentIntegrity": "PASS",
+    "B_technicalSeoGeoAeo": "PASS",
+    "C_linksAnchorsMediaCommercial": "PASS",
+    "D_deploymentAndSearchSetup": "PASS"
+  },
+  "summaryMetrics": {
+    "brokenLinks": 0,
+    "badAnchors": 0,
+    "doubleSlashHits": 0,
+    "orphanRoutes": 0,
+    "dupH2": 0,
+    "unparsedBold": 0,
+    "schemaErrors": 0,
+    "faqSyncIssues": 0,
+    "highSimBrandPairs": 0,
+    "affUrlMismatches": 0,
+    "histCtaLeaks": 0,
+    "localPathLeaks": 0,
+    "templatePlaceholderLeaks": 0,
+    "hasZeroPlaceholderHooks": true,
+    "robotsNoSearchDisallowInProd": true,
+    "sitemapAutoExcludesNoindex": true,
+    "pagefindExists": true
+  },
+  "urls": [
+    {
+      "url": "/404.html",
+      "pageType": "error_404",
+      "canonical": "https://jichangx.homes/404.html",
+      "robotsMeta": "noindex, nofollow",
+      "titleLen": 43,
+      "descLen": 24,
+      "h1Count": 0,
+      "readableHanChars": 11,
+      "ldTypes": [],
+      "outInternal": 0,
+      "outExternal": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/about/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/about/",
+      "robotsMeta": "index, follow",
+      "titleLen": 63,
+      "descLen": 69,
+      "h1Count": 1,
+      "readableHanChars": 300,
+      "ldTypes": [
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "outInternal": 104,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/ai/",
+      "robotsMeta": "index, follow",
+      "titleLen": 63,
+      "descLen": 111,
+      "h1Count": 1,
+      "readableHanChars": 10536,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 114,
+      "outExternal": 91,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/character-consistency/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/ai/short-drama/character-consistency/",
+      "robotsMeta": "index, follow",
+      "titleLen": 56,
+      "descLen": 60,
+      "h1Count": 1,
+      "readableHanChars": 6162,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 106,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/cost/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/ai/short-drama/cost/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 73,
+      "h1Count": 1,
+      "readableHanChars": 5709,
+      "ldTypes": [
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 109,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/ai/short-drama/",
+      "robotsMeta": "index, follow",
+      "titleLen": 67,
+      "descLen": 102,
+      "h1Count": 1,
+      "readableHanChars": 11850,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 148,
+      "outExternal": 81,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/rights/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/ai/short-drama/rights/",
+      "robotsMeta": "index, follow",
+      "titleLen": 57,
+      "descLen": 63,
+      "h1Count": 1,
+      "readableHanChars": 6113,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 108,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/breezenet/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/breezenet/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 122,
+      "h1Count": 1,
+      "readableHanChars": 5747,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 120,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/civetnet/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/civetnet/",
+      "robotsMeta": "index, follow",
+      "titleLen": 53,
+      "descLen": 140,
+      "h1Count": 1,
+      "readableHanChars": 2467,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/dalaoyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 48,
+      "descLen": 101,
+      "h1Count": 1,
+      "readableHanChars": 5505,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 124,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/edgenova/",
+      "robotsMeta": "index, follow",
+      "titleLen": 52,
+      "descLen": 117,
+      "h1Count": 1,
+      "readableHanChars": 2881,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/ermaoyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 106,
+      "h1Count": 1,
+      "readableHanChars": 5269,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 136,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/firefly/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/firefly/",
+      "robotsMeta": "index, follow",
+      "titleLen": 55,
+      "descLen": 141,
+      "h1Count": 1,
+      "readableHanChars": 2708,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/flashleap/",
+      "robotsMeta": "index, follow",
+      "titleLen": 49,
+      "descLen": 113,
+      "h1Count": 1,
+      "readableHanChars": 2221,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flycat/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/flycat/",
+      "robotsMeta": "index, follow",
+      "titleLen": 48,
+      "descLen": 111,
+      "h1Count": 1,
+      "readableHanChars": 6184,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 119,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/globalcloud/",
+      "robotsMeta": "index, follow",
+      "titleLen": 59,
+      "descLen": 163,
+      "h1Count": 1,
+      "readableHanChars": 2501,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/guangnianti/",
+      "robotsMeta": "index, follow",
+      "titleLen": 50,
+      "descLen": 115,
+      "h1Count": 1,
+      "readableHanChars": 5216,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 136,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/guangsuyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 57,
+      "descLen": 94,
+      "h1Count": 1,
+      "readableHanChars": 6200,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/huanqiuti/",
+      "robotsMeta": "index, follow",
+      "titleLen": 54,
+      "descLen": 105,
+      "h1Count": 1,
+      "readableHanChars": 3016,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/brands/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 71,
+      "h1Count": 1,
+      "readableHanChars": 5545,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 223,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/invisible/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/invisible/",
+      "robotsMeta": "index, follow",
+      "titleLen": 54,
+      "descLen": 100,
+      "h1Count": 1,
+      "readableHanChars": 4852,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 117,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/jilianyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 55,
+      "descLen": 109,
+      "h1Count": 1,
+      "readableHanChars": 5908,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 119,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/kexinyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 76,
+      "h1Count": 1,
+      "readableHanChars": 2322,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kuaili/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/kuaili/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 107,
+      "h1Count": 1,
+      "readableHanChars": 5495,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 137,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/lingdongcloud/",
+      "robotsMeta": "index, follow",
+      "titleLen": 56,
+      "descLen": 118,
+      "h1Count": 1,
+      "readableHanChars": 3606,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/liulianyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 54,
+      "descLen": 129,
+      "h1Count": 1,
+      "readableHanChars": 2540,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/roxi/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/roxi/",
+      "robotsMeta": "index, follow",
+      "titleLen": 50,
+      "descLen": 120,
+      "h1Count": 1,
+      "readableHanChars": 5012,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 127,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/shandianshu/",
+      "robotsMeta": "index, follow",
+      "titleLen": 50,
+      "descLen": 103,
+      "h1Count": 1,
+      "readableHanChars": 2506,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 118,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/shenxing/",
+      "robotsMeta": "index, follow",
+      "titleLen": 50,
+      "descLen": 84,
+      "h1Count": 1,
+      "readableHanChars": 2269,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/sogoyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 49,
+      "descLen": 151,
+      "h1Count": 1,
+      "readableHanChars": 2467,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/speedworld/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/speedworld/",
+      "robotsMeta": "index, follow",
+      "titleLen": 54,
+      "descLen": 106,
+      "h1Count": 1,
+      "readableHanChars": 5240,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 126,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/tiziyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 80,
+      "h1Count": 1,
+      "readableHanChars": 2418,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/twilight/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/twilight/",
+      "robotsMeta": "index, follow",
+      "titleLen": 48,
+      "descLen": 121,
+      "h1Count": 1,
+      "readableHanChars": 5825,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 124,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/u1s1/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/u1s1/",
+      "robotsMeta": "index, follow",
+      "titleLen": 63,
+      "descLen": 114,
+      "h1Count": 1,
+      "readableHanChars": 4961,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 121,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/wavenet/",
+      "robotsMeta": "index, follow",
+      "titleLen": 54,
+      "descLen": 120,
+      "h1Count": 1,
+      "readableHanChars": 3351,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/weitu/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/weitu/",
+      "robotsMeta": "index, follow",
+      "titleLen": 62,
+      "descLen": 111,
+      "h1Count": 1,
+      "readableHanChars": 5128,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 119,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/worryfree/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 107,
+      "h1Count": 1,
+      "readableHanChars": 2631,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/xiaoming-cloud/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 114,
+      "h1Count": 1,
+      "readableHanChars": 2152,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 112,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/xingdaomeng/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 115,
+      "h1Count": 1,
+      "readableHanChars": 6573,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 124,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/yifanyun/",
+      "robotsMeta": "index, follow",
+      "titleLen": 49,
+      "descLen": 136,
+      "h1Count": 1,
+      "readableHanChars": 2392,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/yunjiexian/",
+      "robotsMeta": "index, follow",
+      "titleLen": 58,
+      "descLen": 119,
+      "h1Count": 1,
+      "readableHanChars": 2559,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 110,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "pageType": "brand_review",
+      "canonical": "https://jichangx.homes/brands/yuzoucloud/",
+      "robotsMeta": "index, follow",
+      "titleLen": 52,
+      "descLen": 74,
+      "h1Count": 1,
+      "readableHanChars": 2391,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 110,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/buying-guide/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/buying-guide/",
+      "robotsMeta": "index, follow",
+      "titleLen": 59,
+      "descLen": 73,
+      "h1Count": 1,
+      "readableHanChars": 5756,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 132,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/changelog/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/changelog/",
+      "robotsMeta": "index, follow",
+      "titleLen": 51,
+      "descLen": 55,
+      "h1Count": 1,
+      "readableHanChars": 1455,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/checklist/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/checklist/",
+      "robotsMeta": "index, follow",
+      "titleLen": 62,
+      "descLen": 72,
+      "h1Count": 1,
+      "readableHanChars": 6737,
+      "ldTypes": [
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 125,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/clients/clash-verge-rev/",
+      "robotsMeta": "index, follow",
+      "titleLen": 67,
+      "descLen": 137,
+      "h1Count": 1,
+      "readableHanChars": 5593,
+      "ldTypes": [
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/clients/",
+      "robotsMeta": "index, follow",
+      "titleLen": 59,
+      "descLen": 109,
+      "h1Count": 1,
+      "readableHanChars": 6004,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 106,
+      "outExternal": 57,
+      "status": "PASS"
+    },
+    {
+      "url": "/compare/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/compare/",
+      "robotsMeta": "index, follow",
+      "titleLen": 45,
+      "descLen": 81,
+      "h1Count": 1,
+      "readableHanChars": 8027,
+      "ldTypes": [
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 167,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/compatibility/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/compatibility/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 154,
+      "h1Count": 1,
+      "readableHanChars": 5875,
+      "ldTypes": [
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 139,
+      "outExternal": 29,
+      "status": "PASS"
+    },
+    {
+      "url": "/contact/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/contact/",
+      "robotsMeta": "index, follow",
+      "titleLen": 46,
+      "descLen": 55,
+      "h1Count": 1,
+      "readableHanChars": 120,
+      "ldTypes": [
+        "ContactPage",
+        "BreadcrumbList"
+      ],
+      "outInternal": 103,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/corrections/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/corrections/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 42,
+      "h1Count": 1,
+      "readableHanChars": 300,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 103,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/diagnostics/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/diagnostics/",
+      "robotsMeta": "index, follow",
+      "titleLen": 49,
+      "descLen": 83,
+      "h1Count": 1,
+      "readableHanChars": 7018,
+      "ldTypes": [
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 110,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/disclaimer/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/disclaimer/",
+      "robotsMeta": "index, follow",
+      "titleLen": 38,
+      "descLen": 55,
+      "h1Count": 1,
+      "readableHanChars": 330,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/disclosure/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/disclosure/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 26,
+      "h1Count": 1,
+      "readableHanChars": 302,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/editorial-policy/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/editorial-policy/",
+      "robotsMeta": "index, follow",
+      "titleLen": 45,
+      "descLen": 41,
+      "h1Count": 1,
+      "readableHanChars": 347,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 103,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/entitlements/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/entitlements/",
+      "robotsMeta": "index, follow",
+      "titleLen": 70,
+      "descLen": 79,
+      "h1Count": 1,
+      "readableHanChars": 8087,
+      "ldTypes": [
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 144,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/evidence/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/evidence/",
+      "robotsMeta": "index, follow",
+      "titleLen": 61,
+      "descLen": 107,
+      "h1Count": 1,
+      "readableHanChars": 5786,
+      "ldTypes": [
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 128,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/guides/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/guides/",
+      "robotsMeta": "index, follow",
+      "titleLen": 59,
+      "descLen": 68,
+      "h1Count": 1,
+      "readableHanChars": 7244,
+      "ldTypes": [
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 29,
+      "status": "PASS"
+    },
+    {
+      "url": "/",
+      "pageType": "homepage",
+      "canonical": "https://jichangx.homes/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 90,
+      "h1Count": 1,
+      "readableHanChars": 2769,
+      "ldTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage"
+      ],
+      "outInternal": 167,
+      "outExternal": 2,
+      "status": "PASS"
+    },
+    {
+      "url": "/intel/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/intel/",
+      "robotsMeta": "index, follow",
+      "titleLen": 50,
+      "descLen": 72,
+      "h1Count": 1,
+      "readableHanChars": 6068,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 111,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/knowledge/",
+      "robotsMeta": "index, follow",
+      "titleLen": 46,
+      "descLen": 100,
+      "h1Count": 1,
+      "readableHanChars": 6145,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 131,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/lab/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/lab/",
+      "robotsMeta": "index, follow",
+      "titleLen": 49,
+      "descLen": 83,
+      "h1Count": 1,
+      "readableHanChars": 4691,
+      "ldTypes": [
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 116,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/methodology/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/methodology/",
+      "robotsMeta": "index, follow",
+      "titleLen": 48,
+      "descLen": 66,
+      "h1Count": 1,
+      "readableHanChars": 358,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/network/iepl-iplc/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/network/iepl-iplc/",
+      "robotsMeta": "index, follow",
+      "titleLen": 62,
+      "descLen": 100,
+      "h1Count": 1,
+      "readableHanChars": 6838,
+      "ldTypes": [
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 146,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/network/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/network/",
+      "robotsMeta": "index, follow",
+      "titleLen": 60,
+      "descLen": 151,
+      "h1Count": 1,
+      "readableHanChars": 5344,
+      "ldTypes": [
+        "DefinedTermSet",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 107,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/offers/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/offers/",
+      "robotsMeta": "index, follow",
+      "titleLen": 55,
+      "descLen": 55,
+      "h1Count": 1,
+      "readableHanChars": 4747,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 138,
+      "outExternal": 3,
+      "status": "PASS"
+    },
+    {
+      "url": "/plans/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/plans/",
+      "robotsMeta": "index, follow",
+      "titleLen": 67,
+      "descLen": 60,
+      "h1Count": 1,
+      "readableHanChars": 5964,
+      "ldTypes": [
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 308,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/plans/one-time/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/plans/one-time/",
+      "robotsMeta": "index, follow",
+      "titleLen": 61,
+      "descLen": 82,
+      "h1Count": 1,
+      "readableHanChars": 4408,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 161,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/plans/yearly/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/plans/yearly/",
+      "robotsMeta": "index, follow",
+      "titleLen": 60,
+      "descLen": 98,
+      "h1Count": 1,
+      "readableHanChars": 3890,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 174,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/privacy/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/privacy/",
+      "robotsMeta": "index, follow",
+      "titleLen": 47,
+      "descLen": 75,
+      "h1Count": 1,
+      "readableHanChars": 321,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/recommend/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/recommend/",
+      "robotsMeta": "index, follow",
+      "titleLen": 55,
+      "descLen": 58,
+      "h1Count": 1,
+      "readableHanChars": 7206,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 140,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/recommend/ranking/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/recommend/ranking/",
+      "robotsMeta": "index, follow",
+      "titleLen": 55,
+      "descLen": 57,
+      "h1Count": 1,
+      "readableHanChars": 5745,
+      "ldTypes": [
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 191,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/resources/",
+      "robotsMeta": "index, follow",
+      "titleLen": 59,
+      "descLen": 82,
+      "h1Count": 1,
+      "readableHanChars": 11134,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 114,
+      "outExternal": 97,
+      "status": "PASS"
+    },
+    {
+      "url": "/reviews/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/reviews/",
+      "robotsMeta": "index, follow",
+      "titleLen": 56,
+      "descLen": 42,
+      "h1Count": 1,
+      "readableHanChars": 5352,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 173,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/scenarios/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/scenarios/",
+      "robotsMeta": "index, follow",
+      "titleLen": 67,
+      "descLen": 95,
+      "h1Count": 1,
+      "readableHanChars": 5196,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 104,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/search/",
+      "pageType": "search",
+      "canonical": "https://jichangx.homes/search/",
+      "robotsMeta": "noindex, nofollow",
+      "titleLen": 55,
+      "descLen": 83,
+      "h1Count": 1,
+      "readableHanChars": 177,
+      "ldTypes": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/sitemap/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/sitemap/",
+      "robotsMeta": "index, follow",
+      "titleLen": 61,
+      "descLen": 53,
+      "h1Count": 1,
+      "readableHanChars": 609,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "outInternal": 182,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/terms/",
+      "pageType": "trust_legal",
+      "canonical": "https://jichangx.homes/terms/",
+      "robotsMeta": "index, follow",
+      "titleLen": 43,
+      "descLen": 43,
+      "h1Count": 1,
+      "readableHanChars": 329,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "outInternal": 102,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/tools/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/tools/",
+      "robotsMeta": "index, follow",
+      "titleLen": 58,
+      "descLen": 62,
+      "h1Count": 1,
+      "readableHanChars": 4974,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 146,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/tools/value/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/tools/value/",
+      "robotsMeta": "index, follow",
+      "titleLen": 63,
+      "descLen": 69,
+      "h1Count": 1,
+      "readableHanChars": 6166,
+      "ldTypes": [
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 106,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/tradeoffs/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/tradeoffs/",
+      "robotsMeta": "index, follow",
+      "titleLen": 67,
+      "descLen": 97,
+      "h1Count": 1,
+      "readableHanChars": 5761,
+      "ldTypes": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 120,
+      "outExternal": 1,
+      "status": "PASS"
+    },
+    {
+      "url": "/tradeoffs/monthly-vs-yearly/",
+      "pageType": "pillar_or_tool",
+      "canonical": "https://jichangx.homes/tradeoffs/monthly-vs-yearly/",
+      "robotsMeta": "index, follow",
+      "titleLen": 58,
+      "descLen": 79,
+      "h1Count": 1,
+      "readableHanChars": 4296,
+      "ldTypes": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "outInternal": 124,
+      "outExternal": 1,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" width="140" height="40" fill="none" role="img" aria-label="选机场">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#292D32"/>
+  <path d="M11 13L18 20M18 20L11 27M18 20L25 27" stroke="#FCFBF7" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M18 20L25 13" stroke="#EAA45F" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="25" cy="13" r="2.2" fill="#EAA45F"/>
+  <text x="42" y="26" fill="#292D32" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="700">选机场</text>
+</svg>

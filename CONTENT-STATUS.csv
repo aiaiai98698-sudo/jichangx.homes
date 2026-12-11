@@ -1,0 +1,83 @@
+url,file_path,title,category,tier,chars,status
+/404.html,docs/404.md,"404 未找到页面｜选机场 XuanJichang",404.html,Core,65,verified_noindex
+/about/,docs/about/index.md,"关于选机场（XuanJichang）｜选对机场，连接更自由｜选机场 XuanJichang",about,Core,638,verified_local_dev
+/ai/,docs/ai/index.md,"通用 AI 工具知识中心（45 份独立工具档案与使用条件）｜选机场 XuanJichang",ai,S,17847,verified_local_dev
+/ai/short-drama/character-consistency/,docs/ai/short-drama/character-consistency/index.md,"AI 短剧与漫剧角色一致性及分镜资产管理指南｜选机场 XuanJichang",ai,S,9955,verified_local_dev
+/ai/short-drama/cost/,docs/ai/short-drama/cost/index.md,"AI 短剧制作成本计算器与预算口径｜选机场 XuanJichang",ai,S,9566,verified_local_dev
+/ai/short-drama/,docs/ai/short-drama/index.md,"AI 短剧与 AI 漫剧制作大全｜40 款工具、九步流程与选购研究｜选机场 XuanJichang",ai,S,17958,verified_local_dev
+/ai/short-drama/rights/,docs/ai/short-drama/rights/index.md,"AI 短剧版权、肖像、声音授权与发行前合规核查｜选机场 XuanJichang",ai,S,9536,verified_local_dev
+/brands/breezenet/,docs/brands/breezenet/index.md,"微风网络机场评测与套餐价格：详细价格表、清风年付与50节点实测解析｜选机场 XuanJichang",brands,S,13688,verified_local_dev
+/brands/civetnet/,docs/brands/civetnet/index.md,"灵猫网络机场评测与套餐价格：85元年付、Small/Big与专属客户端｜选机场 XuanJichang",brands,A/B,3985,verified_local_dev
+/brands/dalaoyun/,docs/brands/dalaoyun/index.md,"大佬云机场评测与套餐价格：低预算60GB年付与同质化选型避坑｜选机场 XuanJichang",brands,S,10203,verified_local_dev
+/brands/edgenova/,docs/brands/edgenova/index.md,"边缘节点机场历史档案：历史极界套餐、限时月付与年付资料与现行信息核查｜选机场 XuanJichang",brands,A/B,4421,verified_local_dev
+/brands/ermaoyun/,docs/brands/ermaoyun/index.md,"二猫云机场评测与套餐价格：20元130GB、89元年付与定制客户端｜选机场 XuanJichang",brands,S,11554,verified_local_dev
+/brands/firefly/,docs/brands/firefly/index.md,"Firefly机场评测与套餐价格：96元年付、Lite系列与历史多周期产品｜选机场 XuanJichang",brands,A/B,5157,verified_local_dev
+/brands/flashleap/,docs/brands/flashleap/index.md,"闪跃机场评测与套餐价格：24元150GB、96元年付与活动规则｜选机场 XuanJichang",brands,A/B,3833,verified_local_dev
+/brands/flycat/,docs/brands/flycat/index.md,"飞猫云机场评测与套餐价格：专属客户端、84元学生版与实测解读｜选机场 XuanJichang",brands,S,13294,verified_local_dev
+/brands/globalcloud/,docs/brands/globalcloud/index.md,"全球云机场评测与套餐价格：Trojan/Shadowsocks、99元年付与多周期｜选机场 XuanJichang",brands,A/B,4218,verified_local_dev
+/brands/guangnianti/,docs/brands/guangnianti/index.md,"光年梯机场评测与套餐价格：18元110GB、IEPL与VLESS｜选机场 XuanJichang",brands,S,10581,verified_local_dev
+/brands/guangsuyun/,docs/brands/guangsuyun/index.md,"光速云评测与七档套餐拆解｜IEPL/IPLC、99元年付、147永久与实测证据｜选机场 XuanJichang",brands,S,10141,verified_local_dev
+/brands/huanqiuti/,docs/brands/huanqiuti/index.md,"环球梯机场评测与套餐资料：60GB低预算年付折算与无Hash原始入口核查｜选机场 XuanJichang",brands,A/B,5207,verified_local_dev
+/brands/,docs/brands/index.md,"全部 34 家机场品牌档案与检索库｜选机场 XuanJichang",brands,S,10907,verified_local_dev
+/brands/invisible/,docs/brands/invisible/index.md,"隐形人机场评测与套餐价格：九档详表核算、IPLC专线与专属客户端绑定取舍｜选机场 XuanJichang",brands,S,9648,verified_local_dev
+/brands/jilianyun/,docs/brands/jilianyun/index.md,"极连云机场评测与套餐价格：18元100GB、IEPL专线与光年梯同价位对比｜选机场 XuanJichang",brands,S,11219,verified_local_dev
+/brands/kexinyun/,docs/brands/kexinyun/index.md,"可信云机场评测与套餐价格：25元150GB、第三方客户端与中性证据｜选机场 XuanJichang",brands,A/B,3699,verified_local_dev
+/brands/kuaili/,docs/brands/kuaili/index.md,"快狸机场评测与套餐价格：15元起、五档月付与第三方订阅限制｜选机场 XuanJichang",brands,S,11819,verified_local_dev
+/brands/lingdongcloud/,docs/brands/lingdongcloud/index.md,"灵动云机场历史档案：2026年8月历史多周期、流量包与测试摘要与现行信息核查｜选机场 XuanJichang",brands,A/B,5514,verified_local_dev
+/brands/liulianyun/,docs/brands/liulianyun/index.md,"榴莲云机场评测与套餐资料：协议未知带来的客户端兼容性边界与60GB档核查｜选机场 XuanJichang",brands,A/B,4406,verified_local_dev
+/brands/roxi/,docs/brands/roxi/index.md,"Roxi机场评测与套餐价格：VIP/SVIP、免费套餐与设备权益｜选机场 XuanJichang",brands,S,11289,verified_local_dev
+/brands/shandianshu/,docs/brands/shandianshu/index.md,"闪电鼠机场评测与套餐资料：季付7折优惠互斥核验与60GB年付边界｜选机场 XuanJichang",brands,A/B,4270,verified_local_dev
+/brands/shenxing/,docs/brands/shenxing/index.md,"神行加速机场评测与套餐价格：14元年付折算、120GB与新客优惠｜选机场 XuanJichang",brands,A/B,3678,verified_local_dev
+/brands/sogoyun/,docs/brands/sogoyun/index.md,"SOGO云机场评测与套餐价格：98元年付、九档产品与专属客户端｜选机场 XuanJichang",brands,A/B,4062,verified_local_dev
+/brands/speedworld/,docs/brands/speedworld/index.md,"速界机场评测与套餐价格：25元150GB、VLESS协议与AI可用性边界｜选机场 XuanJichang",brands,S,10806,verified_local_dev
+/brands/tiziyun/,docs/brands/tiziyun/index.md,"梯子云机场评测与套餐价格：自研客户端与通用订阅双支持、60GB年付｜选机场 XuanJichang",brands,A/B,3924,verified_local_dev
+/brands/twilight/,docs/brands/twilight/index.md,"暮光加速机场评测与套餐价格：九档套餐、BGP调度与不限时流量｜选机场 XuanJichang",brands,S,12039,verified_local_dev
+/brands/u1s1/,docs/brands/u1s1/index.md,"U1S1机场评测与套餐价格：IPLC、20元120GB至1500GB全档算例与晚间实测解析｜选机场 XuanJichang",brands,S,11088,verified_local_dev
+/brands/wavenet/,docs/brands/wavenet/index.md,"浪网机场历史档案：历史商业2000G、多周期价格及缺失流量与现行信息核查｜选机场 XuanJichang",brands,A/B,4982,verified_local_dev
+/brands/weitu/,docs/brands/weitu/index.md,"唯兔云机场评测与套餐价格：10档价表拆解、19.9元常规 vs 限量款及Trojan实测｜选机场 XuanJichang",brands,S,11603,verified_local_dev
+/brands/worryfree/,docs/brands/worryfree/index.md,"无忧链接机场评测与套餐价格：79元MINI、19元月付与专属客户端｜选机场 XuanJichang",brands,A/B,4181,verified_local_dev
+/brands/xiaoming-cloud/,docs/brands/xiaoming-cloud/index.md,"小明 Cloud机场评测与套餐价格：5元600GB与365天总流量｜选机场 XuanJichang",brands,A/B,3904,verified_local_dev
+/brands/xingdaomeng/,docs/brands/xingdaomeng/index.md,"星岛梦机场评测与套餐价格：九档产品、1倍流量倍率与实测解析｜选机场 XuanJichang",brands,S,14703,verified_local_dev
+/brands/yifanyun/,docs/brands/yifanyun/index.md,"一翻云机场评测与套餐价格：三种协议、20元150GB与多档流量｜选机场 XuanJichang",brands,A/B,3983,verified_local_dev
+/brands/yunjiexian/,docs/brands/yunjiexian/index.md,"云界线机场评测与套餐资料：双候选推广入口核查、60GB折算与yjx888优惠解析｜选机场 XuanJichang",brands,A/B,4331,verified_local_dev
+/brands/yuzoucloud/,docs/brands/yuzoucloud/index.md,"宇宙云机场历史档案：历史96元年付、节点资料与信息核查与现行信息核查｜选机场 XuanJichang",brands,A/B,3548,verified_local_dev
+/buying-guide/,docs/buying-guide/index.md,"机场怎么选｜X-Choice 四维机场选购完整指南｜选机场 XuanJichang",buying-guide,S,13714,verified_local_dev
+/changelog/,docs/changelog/index.md,"全站更新记录（Changelog）｜选机场 XuanJichang",changelog,Core,2851,verified_local_dev
+/checklist/,docs/checklist/index.md,"X-Checklist 机场购买前 13 项自主核查清单｜选机场 XuanJichang",checklist,S,10268,verified_local_dev
+/clients/clash-verge-rev/,docs/clients/clash-verge-rev/index.md,"Clash Verge Rev 使用教程与 Mihomo 内核解析｜选机场 XuanJichang",clients,S,11773,verified_local_dev
+/clients/,docs/clients/index.md,"代理客户端大全与官方入口（28 款全平台软件档案）｜选机场 XuanJichang",clients,S,16885,verified_local_dev
+/compare/,docs/compare/index.md,"品牌与套餐横向对比中心｜选机场 XuanJichang",compare,S,12537,verified_local_dev
+/compatibility/,docs/compatibility/index.md,"客户端与机场兼容性查询矩阵｜选机场 XuanJichang",compatibility,S,12040,verified_local_dev
+/contact/,docs/contact/index.md,"联系方式与商务/纠错对接｜选机场 XuanJichang",contact,Core,344,verified_local_dev
+/corrections/,docs/corrections/index.md,"内容纠错机制与事实更正流程｜选机场 XuanJichang",corrections,Core,605,verified_local_dev
+/diagnostics/,docs/diagnostics/index.md,"网络故障交互排查工具与解决方案｜选机场 XuanJichang",diagnostics,S,11737,verified_local_dev
+/disclaimer/,docs/disclaimer/index.md,"免责声明｜选机场 XuanJichang",disclaimer,Core,478,verified_local_dev
+/disclosure/,docs/disclosure/index.md,"商业推广与联盟佣金披露说明｜选机场 XuanJichang",disclosure,Core,573,verified_local_dev
+/editorial-policy/,docs/editorial-policy/index.md,"编辑原则与内容审核规范｜选机场 XuanJichang",editorial-policy,Core,522,verified_local_dev
+/entitlements/,docs/entitlements/index.md,"X-Rights 套餐权益对照数据库｜设备限制、同时在线与第三方订阅比较｜选机场 XuanJichang",entitlements,S,12184,verified_local_dev
+/evidence/,docs/evidence/index.md,"机场实测与历史证据档案馆（24 张原始截图与文字存证）｜选机场 XuanJichang",evidence,S,14346,verified_local_dev
+/guides/,docs/guides/index.md,"新手机场使用教程：从订阅获取、客户端配置到分流规则｜选机场 XuanJichang",guides,S,18239,verified_local_dev
+/,docs/index.md,"选机场｜2026—2027机场推荐、套餐价格与机场选购指南",home,Core,0,verified_local_dev
+/intel/,docs/intel/index.md,"机场风险情报、消费避坑与跑路判据｜选机场 XuanJichang",intel,S,10052,verified_local_dev
+/knowledge/,docs/knowledge/index.md,"网络知识与消费科普总中心｜选机场 XuanJichang",knowledge,S,11994,verified_local_dev
+/lab/,docs/lab/index.md,"选机场数据实验室与统计口径说明｜选机场 XuanJichang",lab,S,11159,verified_local_dev
+/methodology/,docs/methodology/index.md,"研究方法论与事实证据口径规范｜选机场 XuanJichang",methodology,Core,670,verified_local_dev
+/network/iepl-iplc/,docs/network/iepl-iplc/index.md,"IEPL 与 IPLC 专线、BGP 与中转技术深度解析｜选机场 XuanJichang",network,S,11927,verified_local_dev
+/network/,docs/network/index.md,"网络线路、协议与性能指标技术百科（26 项核心概念）｜选机场 XuanJichang",network,S,10925,verified_local_dev
+/offers/,docs/offers/index.md,"机场优惠码汇总与官方注册入口（含推广披露）｜选机场 XuanJichang",offers,S,12206,verified_local_dev
+/plans/,docs/plans/index.md,"机场套餐价格数据库（231+ 原始价格记录与 242 条去重套餐）｜选机场 XuanJichang",plans,S,21727,verified_local_dev
+/plans/one-time/,docs/plans/one-time/index.md,"不限时机场与一次性流量套餐研究｜单位流量成本与适用边界｜选机场 XuanJichang",plans,S,10363,verified_local_dev
+/plans/yearly/,docs/plans/yearly/index.md,"年付机场推荐与价格核查｜折合月价、实付总额与长期风险｜选机场 XuanJichang",plans,S,10633,verified_local_dev
+/privacy/,docs/privacy/index.md,"隐私政策与本地数据存储说明｜选机场 XuanJichang",privacy,Core,598,verified_local_dev
+/recommend/,docs/recommend/index.md,"2026—2027 机场推荐与梯子推荐指南｜选机场 XuanJichang",recommend,S,15693,verified_local_dev
+/recommend/ranking/,docs/recommend/ranking/index.md,"机场排行榜与分口径价格榜单｜严禁跨周期混排｜选机场 XuanJichang",recommend,S,14570,verified_local_dev
+/resources/,docs/resources/index.md,"免费资源分享中心（48 项合法开源与公共免费工具）｜选机场 XuanJichang",resources,S,18345,verified_local_dev
+/reviews/,docs/reviews/index.md,"机场品牌评测总览（34 篇独立原创研究矩阵）｜选机场 XuanJichang",reviews,S,12842,verified_local_dev
+/scenarios/,docs/scenarios/index.md,"应用场景研究：AI 办公、流媒体、多设备家庭与 VPN/加速器区别｜选机场 XuanJichang",scenarios,S,10944,verified_local_dev
+/search/,docs/search/index.md,"全站中文搜索（Pagefind 全文检索）｜选机场 XuanJichang",search,Core,168,verified_noindex
+/sitemap/,docs/sitemap/index.md,"HTML 网站地图（全站核心页面与 34 家品牌导航）｜选机场 XuanJichang",sitemap,Core,2758,verified_local_dev
+/terms/,docs/terms/index.md,"服务条款与使用规范｜选机场 XuanJichang",terms,Core,467,verified_local_dev
+/tools/,docs/tools/index.md,"实用工具与资源中心｜消费计算、核查清单与权益对照｜选机场 XuanJichang",tools,S,10308,verified_local_dev
+/tools/value/,docs/tools/value/index.md,"X-Value 长期消费价值计算台｜折合月价与单位流量成本｜选机场 XuanJichang",tools,S,10305,verified_local_dev
+/tradeoffs/,docs/tradeoffs/index.md,"X-Tradeoff 机场消费取舍研究｜月付与年付、低价与高配对比｜选机场 XuanJichang",tradeoffs,S,9824,verified_local_dev
+/tradeoffs/monthly-vs-yearly/,docs/tradeoffs/monthly-vs-yearly/index.md,"机场月付还是年付？折合月价与长期订阅风险取舍研究｜选机场 XuanJichang",tradeoffs,S,9508,verified_local_dev

@@ -1,0 +1,1 @@
+# Canonical directory URLs only. Unknown routes intentionally fall through to 404.html (HTTP 404).

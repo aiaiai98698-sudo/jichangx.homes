@@ -1,0 +1,59 @@
+# Apache Production Candidate Configuration — 选机场 XuanJichang (jichangx.homes)
+# Apply only after explicit production deployment authorization and building with INDEXABLE=true.
+
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Enforce HTTPS and canonical apex domain jichangx.homes
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.jichangx\.homes$ [NC]
+  RewriteRule ^ https://jichangx.homes%{REQUEST_URI} [R=301,L]
+
+  # Enforce trailing slash on directories when directory/index.html exists
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f
+  RewriteRule ^ %{REQUEST_URI}/ [R=301,L]
+</IfModule>
+
+# Real 404 handler (NEVER rewrite unknown paths to /index.html with HTTP 200)
+ErrorDocument 404 /404.html
+
+# MIME types for SVG, WebP, fonts, Pagefind index & wasm
+<IfModule mod_mime.c>
+  AddType image/svg+xml .svg .svgz
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType application/wasm .wasm
+  AddType application/javascript .js .mjs
+  AddType application/octet-stream .pf_index .pf_meta .pf_fragment .pagefind
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Security headers & cache rules (NO X-Robots-Tag: noindex in production!)
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^(robots\.txt)$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+  <FilesMatch "^(sitemap\.xml|rss\.xml)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpg|jpeg|webp|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>

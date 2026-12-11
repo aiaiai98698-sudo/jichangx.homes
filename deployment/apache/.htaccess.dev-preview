@@ -1,0 +1,17 @@
+# Apache Development Preview Configuration (indexable: false)
+# Ensures search engines cannot index staging/dev previews and protects private access.
+
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Optional HTTP Basic Auth (uncomment and point AuthUserFile outside web root before exposing staging)
+# AuthType Basic
+# AuthName "XuanJichang Dev Preview"
+# AuthUserFile /etc/apache2/.htpasswd-jichangx
+# Require valid-user

@@ -1,0 +1,641 @@
+[
+  {
+    "from": "guangsuyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "guangsuyun-光速云-极速版-monthly-1",
+      "guangsuyun-光速云-流光版-monthly-2",
+      "guangsuyun-光速云-量子版-monthly-3",
+      "guangsuyun-光速云-无界版-monthly-4",
+      "guangsuyun-光速云-定制套餐-monthly-5",
+      "guangsuyun-光速云-轻量版-yearly-6",
+      "guangsuyun-光速云-致敬斯诺克147永久套餐-one-time-7"
+    ],
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "from": "twilight",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "twilight-暮光-基础版-monthly-1",
+      "twilight-暮光-标准版-monthly-2",
+      "twilight-暮光-旗舰版-monthly-3",
+      "twilight-暮光-至尊版-monthly-4",
+      "twilight-独享私人定制节点-monthly-5",
+      "twilight-暮光-年付轻量版-yearly-6",
+      "twilight-暮光-不限时轻量包-one-time-7",
+      "twilight-暮光-不限时标准包-one-time-8",
+      "twilight-暮光-不限时大容量包-one-time-9"
+    ],
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "from": "flycat",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "flycat-飞猫-星耀版-monthly-1",
+      "flycat-飞猫-星环版-monthly-2",
+      "flycat-飞猫-银河版-monthly-3",
+      "flycat-飞猫-宇宙版-monthly-4",
+      "flycat-飞猫-定制套餐-monthly-5",
+      "flycat-飞猫-学生版-yearly-6",
+      "flycat-飞猫-不限时套餐-one-time-7"
+    ],
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "from": "breezenet",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "breezenet-乘风-riding-monthly-1",
+      "breezenet-破风-breaking-monthly-2",
+      "breezenet-御风-mastery-monthly-3",
+      "breezenet-清风-breeze-yearly-4",
+      "breezenet-信风-不限时-one-time-5",
+      "breezenet-长风-不限时-one-time-6"
+    ],
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "from": "dalaoyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "dalaoyun-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "from": "xingdaomeng",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "xingdaomeng-星岛梦-超量150g-monthly-1",
+      "xingdaomeng-星岛梦-进阶300g-monthly-2",
+      "xingdaomeng-星岛梦-闪光500g-monthly-3",
+      "xingdaomeng-星岛梦-旗舰1t版-monthly-4",
+      "xingdaomeng-星岛梦-定制套餐-monthly-5",
+      "xingdaomeng-星岛梦-贴心小包-yearly-6",
+      "xingdaomeng-星岛梦-永久不限时100-one-time-7",
+      "xingdaomeng-星岛梦-永久不限时300-one-time-8",
+      "xingdaomeng-星岛梦-永久不限时1tb-one-time-9"
+    ],
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "from": "jilianyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "jilianyun-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "from": "speedworld",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "speedworld-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "from": "invisible",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "invisible-隐形人-白银纪元-monthly-1",
+      "invisible-隐形人-黄金序列-monthly-2",
+      "invisible-隐形人-铂金至臻-monthly-3",
+      "invisible-隐形人-钻石穹顶-monthly-4",
+      "invisible-王者定制版-monthly-5",
+      "invisible-星耀风暴-365天不熄-yearly-6",
+      "invisible-一次性小流量-one-time-7",
+      "invisible-一次性标准流量包-one-time-8",
+      "invisible-一次性精英流量包-one-time-9"
+    ],
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "from": "u1s1",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "u1s1-u1s1-普通人真够了包-monthly-1",
+      "u1s1-u1s1-你以为用不到包-monthly-2",
+      "u1s1-u1s1-瘾大就拉满包-monthly-3",
+      "u1s1-u1s1-我全都要包-monthly-4",
+      "u1s1-u1s1-就是好用包-yearly-5"
+    ],
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "from": "weitu",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "weitu-唯兔云-节假日限时开启-14-9元-monthly-1",
+      "weitu-唯兔云-普通版-monthly-2",
+      "weitu-唯兔云-进阶版-monthly-3",
+      "weitu-唯兔云-专业版-monthly-4",
+      "weitu-唯兔云-至尊版-monthly-5",
+      "weitu-唯兔云-年付加强专线-yearly-6",
+      "weitu-唯兔云-年付版限量款-yearly-7",
+      "weitu-唯兔云-永久不限时-one-time-8",
+      "weitu-唯兔云-永久不限时-one-time-9",
+      "weitu-唯兔云-永久不限时-one-time-10"
+    ],
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "from": "guangnianti",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "guangnianti-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "from": "kuaili",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "kuaili-月付50gb档-monthly-1",
+      "kuaili-月付100gb档-monthly-2",
+      "kuaili-月付250gb档-monthly-3",
+      "kuaili-月付500gb档-monthly-4",
+      "kuaili-月付1tb档-monthly-5",
+      "kuaili-年付30gb档-yearly-6"
+    ],
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "from": "ermaoyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "ermaoyun-二猫云-白猫套餐-monthly-1",
+      "ermaoyun-二猫云-橘猫畅玩版-monthly-2",
+      "ermaoyun-二猫云-牛奶猫尊享版-monthly-3",
+      "ermaoyun-二猫云-黑猫重度用户版-monthly-4",
+      "ermaoyun-二猫年付小包-yearly-5",
+      "ermaoyun-二猫云-不限时套餐-one-time-6"
+    ],
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "from": "roxi",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "roxi-vip-月付-monthly-1",
+      "roxi-vip-季付-quarterly-2",
+      "roxi-vip-年付-yearly-3",
+      "roxi-svip-月付-monthly-4",
+      "roxi-svip-季付-quarterly-5",
+      "roxi-svip-年付-yearly-6"
+    ],
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "from": "xiaoming-cloud",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "xiaoming-cloud-月付-600g-monthly-1",
+      "xiaoming-cloud-月付-1500g-monthly-2",
+      "xiaoming-cloud-月付-3000g-monthly-3",
+      "xiaoming-cloud-365天-600g-yearly-4",
+      "xiaoming-cloud-365天-2000g-yearly-5"
+    ],
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "from": "worryfree",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "worryfree-舒心链接-monthly-1",
+      "worryfree-省心链接-monthly-2",
+      "worryfree-随心链接-monthly-3",
+      "worryfree-忘忧链接-monthly-4",
+      "worryfree-mini链接-yearly-5",
+      "worryfree-100g永久不限时-无忧链接-one-time-6",
+      "worryfree-300g永久不限时-无忧链接-one-time-7"
+    ],
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "from": "firefly",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "firefly-firefly-lite-monthly-1",
+      "firefly-firefly-plus-monthly-2",
+      "firefly-firefly-blaze-monthly-3",
+      "firefly-firefly-nova-monthly-4",
+      "firefly-firefly-年付版-yearly-5",
+      "firefly-firefly-不限时-one-time-6",
+      "firefly-firefly-lite-quarterly-7",
+      "firefly-firefly-plus-quarterly-8",
+      "firefly-firefly-blaze-quarterly-9",
+      "firefly-firefly-nova-quarterly-10",
+      "firefly-firefly-lite-semiannual-11",
+      "firefly-firefly-plus-semiannual-12",
+      "firefly-firefly-blaze-semiannual-13",
+      "firefly-firefly-nova-semiannual-14",
+      "firefly-firefly-lite-yearly-15",
+      "firefly-firefly-plus-yearly-16",
+      "firefly-firefly-blaze-yearly-17",
+      "firefly-firefly-nova-yearly-18",
+      "firefly-firefly-lite-multiyear-19",
+      "firefly-firefly-plus-multiyear-20",
+      "firefly-firefly-blaze-multiyear-21",
+      "firefly-firefly-nova-multiyear-22",
+      "firefly-firefly-lite-multiyear-23",
+      "firefly-firefly-plus-multiyear-24",
+      "firefly-firefly-blaze-multiyear-25",
+      "firefly-firefly-nova-multiyear-26"
+    ],
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "from": "yuzoucloud",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [],
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "from": "civetnet",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "civetnet-灵猫-月付small-monthly-1",
+      "civetnet-灵猫-月付big-monthly-2",
+      "civetnet-灵猫-季付big-quarterly-3",
+      "civetnet-灵猫-年付小包-yearly-4",
+      "civetnet-灵猫-年付small-yearly-5",
+      "civetnet-灵猫-年付big-yearly-6"
+    ],
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "from": "yifanyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "yifanyun-轻享版-monthly-1",
+      "yifanyun-舒享版-monthly-2",
+      "yifanyun-尊享版-monthly-3",
+      "yifanyun-极致版-monthly-4",
+      "yifanyun-98-年付小包-yearly-5",
+      "yifanyun-轻享版-不限时包-one-time-6",
+      "yifanyun-舒享版-不限时包-one-time-7",
+      "yifanyun-尊享版-不限时包-one-time-8"
+    ],
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "from": "sogoyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "sogoyun-基础版-monthly-1",
+      "sogoyun-优选版-monthly-2",
+      "sogoyun-强化版-monthly-3",
+      "sogoyun-顶配版-monthly-4",
+      "sogoyun-小包-年付版-yearly-5",
+      "sogoyun-sogo基础餐不限时版-one-time-6",
+      "sogoyun-sogo优选餐不限时版-one-time-7",
+      "sogoyun-sogo强化餐不限时版-one-time-8",
+      "sogoyun-sogo至尊餐不限时版-one-time-9"
+    ],
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "from": "kexinyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "kexinyun-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "from": "flashleap",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "flashleap-闪动-flicker-monthly-1",
+      "flashleap-飞跃-leap-monthly-2",
+      "flashleap-瞬移-teleport-monthly-3",
+      "flashleap-跃迁-warp-monthly-4",
+      "flashleap-闪跃年付版-yearly-5"
+    ],
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "from": "globalcloud",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "globalcloud-bgp-智能优化-入门方案-monthly-1",
+      "globalcloud-bgp-智能优化-进阶方案-monthly-2",
+      "globalcloud-bgp-智能优化-高端方案-monthly-3",
+      "globalcloud-bgp-智能优化-商业方案-monthly-4",
+      "globalcloud-独享私人专线节点-monthly-5",
+      "globalcloud-轻量版-yearly-6",
+      "globalcloud-bgp-智能优化-不限时轻量包-one-time-7",
+      "globalcloud-bgp-智能优化-不限时标准包-one-time-8",
+      "globalcloud-bgp-智能优化-不限时大容量包-one-time-9"
+    ],
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "from": "shandianshu",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "shandianshu-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "from": "yunjiexian",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "yunjiexian-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "from": "liulianyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "liulianyun-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "from": "shenxing",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "shenxing-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "from": "huanqiuti",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "huanqiuti-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "from": "tiziyun",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "tiziyun-entry-monthly"
+    ],
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "from": "lingdongcloud",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "lingdongcloud-灵动-拂风-monthly-1",
+      "lingdongcloud-灵动-驭浪-monthly-2",
+      "lingdongcloud-灵动-破晓-monthly-3",
+      "lingdongcloud-灵动-凌霄-monthly-4",
+      "lingdongcloud-灵动云-至尊私人定制-monthly-5",
+      "lingdongcloud-灵动-拂风-quarterly-6",
+      "lingdongcloud-灵动-驭浪-quarterly-7",
+      "lingdongcloud-灵动-破晓-quarterly-8",
+      "lingdongcloud-灵动-凌霄-quarterly-9",
+      "lingdongcloud-灵动-拂风-semiannual-10",
+      "lingdongcloud-灵动-驭浪-semiannual-11",
+      "lingdongcloud-灵动-破晓-semiannual-12",
+      "lingdongcloud-灵动-凌霄-semiannual-13",
+      "lingdongcloud-灵动-拂风-yearly-14",
+      "lingdongcloud-灵动-驭浪-yearly-15",
+      "lingdongcloud-灵动-破晓-yearly-16",
+      "lingdongcloud-灵动-凌霄-yearly-17",
+      "lingdongcloud-灵动-穿云-yearly-18",
+      "lingdongcloud-灵动-拂风-multiyear-19",
+      "lingdongcloud-灵动-驭浪-multiyear-20",
+      "lingdongcloud-灵动-破晓-multiyear-21",
+      "lingdongcloud-灵动-凌霄-multiyear-22",
+      "lingdongcloud-灵动-拂风-multiyear-23",
+      "lingdongcloud-灵动-驭浪-multiyear-24",
+      "lingdongcloud-灵动-破晓-multiyear-25",
+      "lingdongcloud-灵动-凌霄-multiyear-26",
+      "lingdongcloud-灵动-闲云-小流量包-one-time-27",
+      "lingdongcloud-灵动-惊云-标准流量包-one-time-28",
+      "lingdongcloud-灵动-飞云-精英流量包-one-time-29"
+    ],
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "from": "wavenet",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "wavenet-浪网-高端-monthly-1",
+      "wavenet-浪网-商业-monthly-2",
+      "wavenet-浪网-定制线路包-monthly-3",
+      "wavenet-浪网-进阶-monthly-4",
+      "wavenet-浪网-入门-monthly-5",
+      "wavenet-浪网-高端-quarterly-6",
+      "wavenet-浪网-商业-quarterly-7",
+      "wavenet-浪网-进阶-quarterly-8",
+      "wavenet-浪网-入门-quarterly-9",
+      "wavenet-浪网-高端-semiannual-10",
+      "wavenet-浪网-商业-semiannual-11",
+      "wavenet-浪网-进阶-semiannual-12",
+      "wavenet-浪网-入门-semiannual-13",
+      "wavenet-浪网-高端-yearly-14",
+      "wavenet-浪网-商业-yearly-15",
+      "wavenet-浪网-年付标准-yearly-16",
+      "wavenet-浪网-进阶-yearly-17",
+      "wavenet-浪网-入门-yearly-18",
+      "wavenet-浪网-高端-multiyear-19",
+      "wavenet-浪网-商业-multiyear-20",
+      "wavenet-浪网-进阶-multiyear-21",
+      "wavenet-浪网-入门-multiyear-22",
+      "wavenet-浪网-高端-multiyear-23",
+      "wavenet-浪网-商业-multiyear-24",
+      "wavenet-浪网-进阶-multiyear-25",
+      "wavenet-浪网-入门-multiyear-26",
+      "wavenet-浪网-小流量包-one-time-27",
+      "wavenet-浪网-标准流量包-one-time-28",
+      "wavenet-浪网-精英流量包-one-time-29"
+    ],
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "from": "edgenova",
+    "fromType": "brand",
+    "relation": "provides_plans",
+    "to": [
+      "edgenova-限时月付-monthly-1",
+      "edgenova-极界-标准-monthly-2",
+      "edgenova-极界-进阶-monthly-3",
+      "edgenova-极界-高级-monthly-4",
+      "edgenova-极界-极限-monthly-5",
+      "edgenova-极界-标准-quarterly-6",
+      "edgenova-极界-进阶-quarterly-7",
+      "edgenova-极界-高级-quarterly-8",
+      "edgenova-极界-极限-quarterly-9",
+      "edgenova-极界-标准-semiannual-10",
+      "edgenova-极界-进阶-semiannual-11",
+      "edgenova-极界-高级-semiannual-12",
+      "edgenova-极界-极限-semiannual-13",
+      "edgenova-限时年付-yearly-14",
+      "edgenova-极界-标准-yearly-15",
+      "edgenova-极界-进阶-yearly-16",
+      "edgenova-极界-高级-yearly-17",
+      "edgenova-极界-极限-yearly-18"
+    ],
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "from": "sd-chatgpt",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-chatgpt",
+    "canonicalUrl": "/ai/#ai-chatgpt"
+  },
+  {
+    "from": "sd-claude",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-claude",
+    "canonicalUrl": "/ai/#ai-claude"
+  },
+  {
+    "from": "sd-gemini",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-gemini",
+    "canonicalUrl": "/ai/#ai-gemini"
+  },
+  {
+    "from": "sd-deepseek",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-deepseek",
+    "canonicalUrl": "/ai/#ai-deepseek"
+  },
+  {
+    "from": "sd-kimi",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-kimi",
+    "canonicalUrl": "/ai/#ai-kimi"
+  },
+  {
+    "from": "sd-doubao",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-doubao",
+    "canonicalUrl": "/ai/#ai-doubao"
+  },
+  {
+    "from": "sd-midjourney",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-midjourney",
+    "canonicalUrl": "/ai/#ai-midjourney"
+  },
+  {
+    "from": "sd-chatgpt-image",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-chatgpt-image",
+    "canonicalUrl": "/ai/#ai-chatgpt-image"
+  },
+  {
+    "from": "sd-firefly",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-adobe-firefly",
+    "canonicalUrl": "/ai/#ai-adobe-firefly"
+  },
+  {
+    "from": "sd-canva",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-canva-ai",
+    "canonicalUrl": "/ai/#ai-canva-ai"
+  },
+  {
+    "from": "sd-flux",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-flux",
+    "canonicalUrl": "/ai/#ai-flux"
+  },
+  {
+    "from": "sd-kling",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-kling-ai",
+    "canonicalUrl": "/ai/#ai-kling-ai"
+  },
+  {
+    "from": "sd-runway",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-runway",
+    "canonicalUrl": "/ai/#ai-runway"
+  },
+  {
+    "from": "sd-google-flow",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-google-flow",
+    "canonicalUrl": "/ai/#ai-google-flow"
+  },
+  {
+    "from": "sd-jimeng",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-jimeng",
+    "canonicalUrl": "/ai/#ai-jimeng"
+  },
+  {
+    "from": "sd-elevenlabs",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-elevenlabs",
+    "canonicalUrl": "/ai/#ai-elevenlabs"
+  },
+  {
+    "from": "sd-suno",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-suno",
+    "canonicalUrl": "/ai/#ai-suno"
+  },
+  {
+    "from": "sd-udio",
+    "fromType": "short_drama_role",
+    "relation": "reuses_canonical_entity",
+    "to": "ai-udio",
+    "canonicalUrl": "/ai/#ai-udio"
+  }
+]

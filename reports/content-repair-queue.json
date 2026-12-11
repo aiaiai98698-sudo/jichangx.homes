@@ -1,0 +1,23 @@
+[
+  {
+    "queueId": "PRE-P1-EVIDENCE",
+    "priority": "P1 / A",
+    "status": "open-prelaunch-gate",
+    "scope": "24 evidence screenshots (data/evidence.json)",
+    "description": "全部 24 张测试图当前处于 review-required（包含可信云推断日期及光速云 08-19 5 张补充图），须在开放 INDEXABLE=true 前复核原始测速日志并确认或保留审慎状态提示。"
+  },
+  {
+    "queueId": "PRE-P1-AFFILIATES",
+    "priority": "P1 / A",
+    "status": "open-prelaunch-gate",
+    "scope": "30 non-historical affiliate URLs & promo codes",
+    "description": "推广入口按 V2.2 原文严格保留，尚未执行公网实网 HTTP 连通性与结账优惠码现行有效核查。"
+  },
+  {
+    "queueId": "PRE-P3-PROD-DEPLOY",
+    "priority": "P3 / External",
+    "status": "awaiting-deployment",
+    "scope": "Live Apache / Cloudflare Pages & GSC / Bing / Baidu / Shenma",
+    "description": "尚未获得正式公网部署、DNS 解析与站长平台授权；须上线后执行 HTTP 头、真实 404 与所有权验证。"
+  }
+]

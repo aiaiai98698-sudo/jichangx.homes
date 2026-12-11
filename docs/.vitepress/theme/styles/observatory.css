@@ -1,0 +1,111 @@
+/* Dark Network Observatory — Strictly scoped to professional report frames */
+.xj-observatory {
+  position: relative;
+  background: var(--obs-bg);
+  color: var(--obs-text);
+  border: 1px solid var(--obs-border);
+  border-radius: var(--xj-radius-md);
+  padding: 22px 24px 24px;
+  margin: 24px 0;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .xj-observatory {
+    padding: 16px 14px 18px;
+  }
+}
+
+.xj-observatory-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--obs-border);
+}
+
+.xj-observatory-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--obs-text);
+}
+
+.xj-observatory-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--obs-muted);
+}
+
+.xj-obs-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--obs-panel-2);
+  border: 1px solid var(--obs-border);
+  color: var(--obs-text);
+}
+
+.xj-obs-tag--ok { color: var(--obs-ok); border-color: rgba(84, 198, 160, 0.45); }
+.xj-obs-tag--warn { color: var(--obs-warn); border-color: rgba(231, 185, 107, 0.45); }
+.xj-obs-tag--fail { color: var(--obs-fail); border-color: rgba(240, 139, 148, 0.45); }
+.xj-obs-tag--unknown { color: var(--obs-unknown); }
+
+.xj-observatory-panel {
+  background: var(--obs-panel-1);
+  border: 1px solid var(--obs-border);
+  border-radius: var(--xj-radius-sm);
+  padding: 16px;
+}
+
+.xj-observatory-foot {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--obs-border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+  font-size: 0.78rem;
+  color: var(--obs-muted);
+}
+
+.xj-observatory-watermark {
+  font-family: var(--xj-font-mono);
+  font-size: 0.74rem;
+  color: rgba(241, 245, 249, 0.36);
+  letter-spacing: 0.04em;
+  user-select: none;
+}
+
+.xj-observatory table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--obs-text);
+  background: var(--obs-panel-1);
+  border: 1px solid var(--obs-border);
+  margin: 12px 0 0;
+}
+
+.xj-observatory th {
+  background: var(--obs-panel-2);
+  color: var(--obs-text);
+  border-bottom: 1px solid var(--obs-border);
+}
+
+.xj-observatory td {
+  border-bottom: 1px solid var(--obs-grid);
+  color: var(--obs-text);
+}
